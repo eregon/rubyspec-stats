@@ -1,1 +1,9 @@
---- {}
+---
+exceptions:
+time: 17.53108361
+files: 1527
+examples: 6389
+expectations: 22991
+failures: 7
+errors: 35
+tagged: 0
