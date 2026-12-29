@@ -1,9 +1,9 @@
 ---
 exceptions:
-time: 17.028000925
+time: 16.6384491
 files: 1530
 examples: 6652
-expectations: 23387
+expectations: 23377
 failures: 4
 errors: 2
 tagged: 0
